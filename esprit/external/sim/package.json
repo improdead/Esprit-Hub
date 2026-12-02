@@ -31,7 +31,8 @@
     "next": "15.4.1",
     "@next/env": "15.4.1",
     "drizzle-orm": "^0.44.5",
-    "postgres": "^3.4.5"
+    "postgres": "^3.4.5",
+    "node-forge": "1.4.1"
   },
   "dependencies": {
     "@linear/sdk": "40.0.0",
